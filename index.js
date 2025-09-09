@@ -1,13 +1,12 @@
-
-var init = require('./init')
-var modules = require('./modules')
+import init from "./init.js";
+import modules from "./modules/index.js";
 
 var toHTML = init([
   modules.attributes,
   modules.props,
   modules.class,
   modules.style,
-  modules.dataset
-])
+  modules.dataset,
+]);
 
-module.exports = toHTML
+export default toHTML;

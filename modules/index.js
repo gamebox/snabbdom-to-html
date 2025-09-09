@@ -1,8 +1,13 @@
+import class_ from "./class.js";
+import props from "./props.js";
+import attributes from "./attributes.js";
+import style from "./style.js";
+import dataset from "./dataset.js";
 
-module.exports = {
-  class: require('./class'),
-  props: require('./props'),
-  attributes: require('./attributes'),
-  style: require('./style'),
-  dataset: require('./dataset')
-}
+export default {
+  class: class_,
+  props,
+  attributes,
+  style,
+  dataset,
+};
